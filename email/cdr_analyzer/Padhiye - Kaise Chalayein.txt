@@ -1,0 +1,43 @@
+CDR / IPDR / IMEI ANALYZER - KAISE CHALAYEIN
+============================================
+
+1. "Run_CDR_Analyzer.bat" par double-click kijiye.
+   (Pehli baar me pandas, openpyxl, xlrd apne-aap install honge - internet chahiye.)
+2. Window khulegi:
+   - "File chuniye"   : ek CDR / IPDR / IMEI file  -> us file ki sabhi reports ek Excel me, alag-alag sheet.
+   - "Folder chuniye" : poora folder (andar ke sub-folder bhi) -> har target ki alag report
+                        + "Consolidated Report" (sabhi files ka milaan).
+   - "Output folder"  : chahein to report ki jagah badlein (warna input ke paas "CDR_Reports" folder banega).
+3. "Report banao" dabaiye. Kaam poora hone par report wala folder apne-aap khulega.
+
+Bina Python wale PC ke liye: "Build_EXE.bat" ek baar chalaiye -> "CDR_Analyzer.exe" ban jayega.
+Command line se: python cdr_analyzer.py "D:\CDR Processing\CDR" --out "D:\Reports"
+
+KAUN SI FILES CHALTI HAIN
+- Airtel, Jio, Vodafone Idea, BSNL ki CDR (CSV / TXT / XLSX / XLS)
+- IMEI based CDR (file ka naam IMEI se shuru)
+- IPDR (Airtel, Jio ke format), .gz files, aur bina password wali .zip
+- Password wali zip pehle extract kijiye.
+
+EK FILE / EK TARGET KI REPORT (sheets)
+Summary | Top Contacts | Max Duration | Raat ke Sampark | Ek-tarfa Sampark |
+Service-Short Code-Intl | Call Type | Max Location | Raat ki Location (sambhavit ghar) |
+Movement (Tower badla) | Din-wise (pehla/aakhri tower) | Ghante-wise | Gap (6+ ghante band) |
+IMEI | IMSI | IMEI me chale Number (IMEI CDR) | Roaming-Circle | Call Forwarding | Data (saaf)
+IPDR: Summary | Public IP | Destination IP | Destination Port | Max Location | Din-wise |
+      Ghante-wise | IMEI | IMSI | Data (saaf)
+
+CONSOLIDATED REPORT (folder)
+Files-Targets | Common Numbers (2+ target se jude) | Target-Target Sampark |
+Common Location (Tower) | Common Location (Lat-Long, ~100 m, Google Maps link) |
+Ek Saath (30 min) - ek hi tower par ek hi samay | Common IMEI | Common IMSI |
+Common Public IP | Common Destination IP | Har Target ke Top 25 | Chhodi gayi files (karan ke saath)
+
+SETTINGS (cdr_analyzer.py ke upar badal sakte hain)
+NIGHT_START = 22, NIGHT_END = 6, GAP_HOURS = 6, COLOC_MINUTES = 30
+
+DHYAN DEIN
+- Ek hi number ki kai files (alag mahine / alag hisse) apne-aap ek target me jud jati hain.
+- Mobile number 91 / 0 hata kar 10 ank me kiye jaate hain.
+- Report sirf madad ke liye hai; court / saboot ke liye asli CDR se milaan karein.
+- Koi data internet par nahi jaata; sab kuch isi computer par hota hai.

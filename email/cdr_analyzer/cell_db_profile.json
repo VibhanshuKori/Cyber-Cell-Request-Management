@@ -1,0 +1,832 @@
+{
+"AGGGBPJG.db": {
+"key": "54693888-1795672084",
+"circle": "Kolkata",
+"mccmnc": [],
+"records": 263251
+},
+"AGHJDHAF.db": {
+"key": "151994368-1795672222",
+"circle": "Uttar Pradesh (West)",
+"mccmnc": [],
+"records": 613917
+},
+"BBLBFIMF.db": {
+"key": "6369280-1786267337",
+"circle": "Jammu & Kashmir",
+"mccmnc": [
+"40462"
+],
+"records": 32336
+},
+"BBLCNMOE.db": {
+"key": "1630208-1709132245",
+"circle": "Jammu & Kashmir",
+"mccmnc": [
+"40575"
+],
+"records": 5123
+},
+"BBMCFAME.db": {
+"key": "6819840-1725621307",
+"circle": "Rajasthan",
+"mccmnc": [
+"40459"
+],
+"records": 37677
+},
+"BBMEPNKF.db": {
+"key": "118796288-1793285795",
+"circle": "Rajasthan",
+"mccmnc": [
+"40460"
+],
+"records": 439107
+},
+"CBNJEIDG.db": {
+"key": "94830592-1791009718",
+"circle": "Gujarat",
+"mccmnc": [],
+"records": 527075
+},
+"CBOMGJPH.db": {
+"key": "24440832-1791009803",
+"circle": "North East",
+"mccmnc": [],
+"records": 116320
+},
+"CKOLNGHO.db": {
+"key": "228036608-1795672016",
+"circle": "Delhi",
+"mccmnc": [],
+"records": 1031205
+},
+"CKPMNOHN.db": {
+"key": "70791168-1795672132",
+"circle": "Mumbai",
+"mccmnc": [],
+"records": 382243
+},
+"CLAFAGLH.db": {
+"key": "6709248-1750305831",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [
+"40475",
+"40493"
+],
+"records": 38987
+},
+"CLBGIKNG.db": {
+"key": "7630848-1709132180",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [
+"40575"
+],
+"records": 25828
+},
+"CLCGAOLG.db": {
+"key": "8650752-1711037132",
+"circle": "Madhya Pradesh & Chhattisgarh",
+"mccmnc": [
+"40458"
+],
+"records": 42678
+},
+"CLCIKLJH.db": {
+"key": "5267456-1709132311",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [
+"40575"
+],
+"records": 18292
+},
+"CLDJCGCF.db": {
+"key": "3682304-1709132490",
+"circle": "West Bengal",
+"mccmnc": [
+"40474"
+],
+"records": 20928
+},
+"CLDKKKEE.db": {
+"key": "62357504-1793285821",
+"circle": "West Bengal",
+"mccmnc": [
+"40567"
+],
+"records": 230592
+},
+"DFHEADLC.db": {
+"key": "22695936-1709132259",
+"circle": "Karnataka",
+"mccmnc": [
+"40444"
+],
+"records": 87647
+},
+"DFJHCLDB.db": {
+"key": "12218368-1709132424",
+"circle": "Tamil Nadu",
+"mccmnc": [
+"405852"
+],
+"records": 46432
+},
+"DJCHOJNO.db": {
+"key": "5152768-1791009288",
+"circle": "Tamil Nadu",
+"mccmnc": [
+"40464"
+],
+"records": 22798
+},
+"DJCIGNPN.db": {
+"key": "46141440-1791008908",
+"circle": "Tamil Nadu",
+"mccmnc": [
+"40484"
+],
+"records": 181255
+},
+"DJDIOBNN.db": {
+"key": "13647872-1709132325",
+"circle": "Maharashtra & Goa",
+"mccmnc": [
+"40466",
+"40411"
+],
+"records": 66199
+},
+"DJDKIOLO.db": {
+"key": "28078080-1718793645",
+"circle": "Maharashtra & Goa",
+"mccmnc": [
+"40427"
+],
+"records": 111243
+},
+"DLHDMFEN.db": {
+"key": "39919616-1709132215",
+"circle": "Gujarat",
+"mccmnc": [
+"40424"
+],
+"records": 153165
+},
+"DLIENNEM.db": {
+"key": "2387968-1709132361",
+"circle": "North East",
+"mccmnc": [
+"405849"
+],
+"records": 8788
+},
+"EFALALIC.db": {
+"key": "251146240-1795671963",
+"circle": "Andhra Pradesh & Telangana",
+"mccmnc": [],
+"records": 1137263
+},
+"EFBMADIB.db": {
+"key": "122937344-1795672078",
+"circle": "Kerala",
+"mccmnc": [],
+"records": 528353
+},
+"EFCPCLAA.db": {
+"key": "283787264-1795672208",
+"circle": "Uttar Pradesh (East)",
+"mccmnc": [],
+"records": 1303395
+},
+"EFKIBGDF.db": {
+"key": "24313856-1791009742",
+"circle": "Jammu & Kashmir",
+"mccmnc": [],
+"records": 127389
+},
+"EFLKDHAG.db": {
+"key": "100691968-1791009863",
+"circle": "Rajasthan",
+"mccmnc": [],
+"records": 565282
+},
+"ELAPIJOP.db": {
+"key": "11907072-1709132397",
+"circle": "Rajasthan",
+"mccmnc": [
+"40487"
+],
+"records": 51042
+},
+"ELFCHOHL.db": {
+"key": "2838528-1709132151",
+"circle": "Andhra Pradesh & Telangana",
+"mccmnc": [],
+"records": 14274
+},
+"ELPOHBOA.db": {
+"key": "5079040-1791008914",
+"circle": "Jammu & Kashmir",
+"mccmnc": [
+"405846"
+],
+"records": 19607
+},
+"EOCALBNJ.db": {
+"key": "90116096-1791009753",
+"circle": "Karnataka",
+"mccmnc": [],
+"records": 489716
+},
+"EODCLBJG.db": {
+"key": "90034176-1791009904",
+"circle": "Tamil Nadu",
+"mccmnc": [],
+"records": 485868
+},
+"FEFICGOB.db": {
+"key": "23101440-1763131980",
+"circle": "Karnataka",
+"mccmnc": [
+"40471"
+],
+"records": 96242
+},
+"FEFKLDMC.db": {
+"key": "86474752-1791008921",
+"circle": "Karnataka",
+"mccmnc": [
+"40486"
+],
+"records": 335956
+},
+"FFGLDPGA.db": {
+"key": "11321344-1791009295",
+"circle": "Tamil Nadu",
+"mccmnc": [
+"40480"
+],
+"records": 45163
+},
+"FFGMLDIP.db": {
+"key": "123035648-1791008971",
+"circle": "Tamil Nadu",
+"mccmnc": [
+"40443"
+],
+"records": 425207
+},
+"FPAONFOI.db": {
+"key": "145424384-1791009780",
+"circle": "Madhya Pradesh & Chhattisgarh",
+"mccmnc": [],
+"records": 711146
+},
+"FPBANFJF.db": {
+"key": "72962048-1791009937",
+"circle": "West Bengal",
+"mccmnc": [],
+"records": 369773
+},
+"FPPMLECH.db": {
+"key": "128032768-1791009689",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [],
+"records": 634534
+},
+"GJJFEBDO.db": {
+"key": "56266752-1777109408",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [
+"40570"
+],
+"records": 185400
+},
+"GJLGFJDN.db": {
+"key": "123691008-1789463786",
+"circle": "Madhya Pradesh & Chhattisgarh",
+"mccmnc": [
+"40478"
+],
+"records": 428987
+},
+"GJMKGCLM.db": {
+"key": "5038080-1709132490",
+"circle": "West Bengal",
+"mccmnc": [
+"405853"
+],
+"records": 19882
+},
+"HBIPDMCB.db": {
+"key": "58888192-1791009704",
+"circle": "Delhi",
+"mccmnc": [],
+"records": 331562
+},
+"HBIPLIAC.db": {
+"key": "2068480-1745645141",
+"circle": "Delhi",
+"mccmnc": [
+"40468"
+],
+"records": 10367
+},
+"HBJALAAB.db": {
+"key": "847872-1709132353",
+"circle": "Mumbai",
+"mccmnc": [],
+"records": 5602
+},
+"HBJBFNOC.db": {
+"key": "38064128-1791009800",
+"circle": "Mumbai",
+"mccmnc": [],
+"records": 212435
+},
+"HHNFKHNM.db": {
+"key": "9240576-1709132195",
+"circle": "Delhi",
+"mccmnc": [
+"40404"
+],
+"records": 41163
+},
+"HHPGKPNL.db": {
+"key": "6184960-1709132351",
+"circle": "Mumbai",
+"mccmnc": [
+"40579"
+],
+"records": 24287
+},
+"HKJBMKHJ.db": {
+"key": "69357568-1791009697",
+"circle": "Tamil Nadu",
+"mccmnc": [],
+"records": 339760
+},
+"HKKCMCHI.db": {
+"key": "247611392-1795672125",
+"circle": "Maharashtra & Goa",
+"mccmnc": [],
+"records": 1150247
+},
+"ILHPOOII.db": {
+"key": "60358656-1795672039",
+"circle": "Haryana",
+"mccmnc": [],
+"records": 301556
+},
+"ILIAPGIH.db": {
+"key": "128069632-1795672150",
+"circle": "Odisha",
+"mccmnc": [],
+"records": 574921
+},
+"JAGDFOHJ.db": {
+"key": "77991936-1793285784",
+"circle": "Mumbai",
+"mccmnc": [
+"40420"
+],
+"records": 371973
+},
+"JEFOAKDA.db": {
+"key": "17768448-1791009739",
+"circle": "Himachal Pradesh",
+"mccmnc": [],
+"records": 91197
+},
+"JFGACLPB.db": {
+"key": "36552704-1791009831",
+"circle": "Punjab",
+"mccmnc": [],
+"records": 226128
+},
+"JFMCAHIM.db": {
+"key": "225529856-1795672068",
+"circle": "Karnataka",
+"mccmnc": [],
+"records": 1022247
+},
+"JFNFBPAL.db": {
+"key": "299323392-1791009893",
+"circle": "Tamil Nadu",
+"mccmnc": [],
+"records": 1343235
+},
+"JGMIKPFC.db": {
+"key": "876544-1709132346",
+"circle": "Mumbai",
+"mccmnc": [],
+"records": 5902
+},
+"JKLLPBOI.db": {
+"key": "16027648-1791009706",
+"circle": "Gujarat",
+"mccmnc": [
+"40457"
+],
+"records": 74265
+},
+"JKLMHFAH.db": {
+"key": "204759040-1793285756",
+"circle": "Gujarat",
+"mccmnc": [
+"40405"
+],
+"records": 684068
+},
+"JKMMAJOH.db": {
+"key": "2179072-1755832915",
+"circle": "North East",
+"mccmnc": [
+"40477"
+],
+"records": 12444
+},
+"JKMOKGMI.db": {
+"key": "6995968-1793285785",
+"circle": "North East",
+"mccmnc": [
+"40575"
+],
+"records": 24503
+},
+"JLKEGFOL.db": {
+"key": "7180288-1793285763",
+"circle": "Himachal Pradesh",
+"mccmnc": [
+"40482"
+],
+"records": 24789
+},
+"JLLFHNOK.db": {
+"key": "79106048-1791008963",
+"circle": "Punjab",
+"mccmnc": [
+"40414"
+],
+"records": 287351
+},
+"JPFBDNLI.db": {
+"key": "139653120-1793285742",
+"circle": "Delhi",
+"mccmnc": [
+"40411"
+],
+"records": 536690
+},
+"KLEMGFLK.db": {
+"key": "54558720-1795672047",
+"circle": "Jammu & Kashmir",
+"mccmnc": [],
+"records": 277404
+},
+"KLFNHNLJ.db": {
+"key": "228143104-1795672184",
+"circle": "Rajasthan",
+"mccmnc": [],
+"records": 1075956
+},
+"KPKCLIBC.db": {
+"key": "40235008-1791009674",
+"circle": "Assam",
+"mccmnc": [],
+"records": 191304
+},
+"KPLENJND.db": {
+"key": "30842880-1791009763",
+"circle": "Kolkata",
+"mccmnc": [],
+"records": 171191
+},
+"KPNGNJJA.db": {
+"key": "82358272-1791009928",
+"circle": "Uttar Pradesh (West)",
+"mccmnc": [],
+"records": 435376
+},
+"LFNLDGPM.db": {
+"key": "4718592-1735197848",
+"circle": "Assam",
+"mccmnc": [
+"40438",
+"40402",
+"40406"
+],
+"records": 20223
+},
+"LFNMLKBL.db": {
+"key": "13918208-1793285731",
+"circle": "Assam",
+"mccmnc": [
+"40575"
+],
+"records": 48817
+},
+"LFOMDOPL.db": {
+"key": "4673536-1791009291",
+"circle": "Kolkata",
+"mccmnc": [
+"40481"
+],
+"records": 22351
+},
+"LFOONLNM.db": {
+"key": "49709056-1793285778",
+"circle": "Kolkata",
+"mccmnc": [
+"40430"
+],
+"records": 193829
+},
+"LFPANLJJ.db": {
+"key": "11849728-1709132481",
+"circle": "Uttar Pradesh (West)",
+"mccmnc": [
+"40566"
+],
+"records": 45966
+},
+"LFPPFHHK.db": {
+"key": "7766016-1777109325",
+"circle": "Punjab",
+"mccmnc": [
+"40454"
+],
+"records": 45934
+},
+"LGJPBDJM.db": {
+"key": "294559744-1795671996",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [],
+"records": 1097312
+},
+"LGKACLJL.db": {
+"key": "209629184-1795672101",
+"circle": "Madhya Pradesh & Chhattisgarh",
+"mccmnc": [],
+"records": 857892
+},
+"LGLDDDBK.db": {
+"key": "183558144-1795672238",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [],
+"records": 792767
+},
+"LIFLDFDJ.db": {
+"key": "2109440-1709132156",
+"circle": "Assam",
+"mccmnc": [
+"405845"
+],
+"records": 7095
+},
+"LJGMENDI.db": {
+"key": "3944448-1709132286",
+"circle": "Kolkata",
+"mccmnc": [
+"405848"
+],
+"records": 14399
+},
+"LJHAGGLH.db": {
+"key": "110829568-1793285816",
+"circle": "Uttar Pradesh (West)",
+"mccmnc": [
+"40456"
+],
+"records": 432391
+},
+"LLIIAMDJ.db": {
+"key": "745472-1709132240",
+"circle": "Himachal Pradesh",
+"mccmnc": [
+"40575"
+],
+"records": 2637
+},
+"LLIIIIBK.db": {
+"key": "4718592-1791009737",
+"circle": "Himachal Pradesh",
+"mccmnc": [
+"40451"
+],
+"records": 20539
+},
+"LLJJIABJ.db": {
+"key": "14217216-1791009294",
+"circle": "Punjab",
+"mccmnc": [
+"40453"
+],
+"records": 67135
+},
+"LLJKCNPK.db": {
+"key": "7835648-1709132385",
+"circle": "Punjab",
+"mccmnc": [
+"40488"
+],
+"records": 33170
+},
+"MAFHEBON.db": {
+"key": "126074880-1791009796",
+"circle": "Maharashtra & Goa",
+"mccmnc": [],
+"records": 652946
+},
+"MHKMJDNG.db": {
+"key": "346914816-1793285717",
+"circle": "Maharashtra & Goa",
+"mccmnc": [
+"40422"
+],
+"records": 1264032
+},
+"MLHBOOKN.db": {
+"key": "30076928-1791009287",
+"circle": "Andhra Pradesh & Telangana",
+"mccmnc": [
+"40473"
+],
+"records": 138011
+},
+"MLHCGCMM.db": {
+"key": "6258688-1709132152",
+"circle": "Andhra Pradesh & Telangana",
+"mccmnc": [
+"40413"
+],
+"records": 24619
+},
+"MLICPGKM.db": {
+"key": "26464256-1791009291",
+"circle": "Kerala",
+"mccmnc": [
+"40472"
+],
+"records": 93672
+},
+"MLIEIDIN.db": {
+"key": "25796608-1709132284",
+"circle": "Kerala",
+"mccmnc": [
+"40446"
+],
+"records": 108792
+},
+"MLJFAOCL.db": {
+"key": "15011840-1791009296",
+"circle": "Bihar & Jharkhand",
+"mccmnc": [
+"40455"
+],
+"records": 71934
+},
+"MLKGICEK.db": {
+"key": "161533952-1793285807",
+"circle": "Uttar Pradesh (East)",
+"mccmnc": [
+"40415"
+],
+"records": 527902
+},
+"NBBDEEDL.db": {
+"key": "33083392-1791009737",
+"circle": "Haryana",
+"mccmnc": [],
+"records": 194705
+},
+"NBDGGFPM.db": {
+"key": "60002304-1791009810",
+"circle": "Odisha",
+"mccmnc": [],
+"records": 309776
+},
+"NKCFNCHD.db": {
+"key": "192032768-1795672033",
+"circle": "Gujarat",
+"mccmnc": [],
+"records": 798993
+},
+"NKEGOKHC.db": {
+"key": "81879040-1795672139",
+"circle": "North East",
+"mccmnc": [],
+"records": 313866
+},
+"OFLNBHMI.db": {
+"key": "100065280-1791008904",
+"circle": "Andhra Pradesh & Telangana",
+"mccmnc": [
+"40407"
+],
+"records": 395150
+},
+"OFMOBPMH.db": {
+"key": "135155712-1793285774",
+"circle": "Kerala",
+"mccmnc": [
+"40419"
+],
+"records": 516203
+},
+"OFNBDHEG.db": {
+"key": "15278080-1709132450",
+"circle": "Uttar Pradesh (East)",
+"mccmnc": [
+"40489"
+],
+"records": 65409
+},
+"OLMNNBEC.db": {
+"key": "9560064-1709132232",
+"circle": "Haryana",
+"mccmnc": [
+"40412"
+],
+"records": 45595
+},
+"OLNOOJEB.db": {
+"key": "6344704-1709132368",
+"circle": "Odisha",
+"mccmnc": [
+"405850"
+],
+"records": 25511
+},
+"PAAGNJJC.db": {
+"key": "11829248-1791009292",
+"circle": "",
+"mccmnc": [
+"40476",
+"405805",
+"405815"
+],
+"records": 66441
+},
+"PAAIHGHD.db": {
+"key": "18980864-1793285787",
+"circle": "Odisha",
+"mccmnc": [
+"40575"
+],
+"records": 70728
+},
+"PAOFEFLC.db": {
+"key": "85893120-1793285763",
+"circle": "Haryana",
+"mccmnc": [
+"40401"
+],
+"records": 267779
+},
+"PAOFMBJD.db": {
+"key": "12836864-1791009289",
+"circle": "Haryana",
+"mccmnc": [
+"40434"
+],
+"records": 58560
+},
+"PFEFBHJH.db": {
+"key": "115560448-1795671972",
+"circle": "Assam",
+"mccmnc": [],
+"records": 454699
+},
+"PLADGBKE.db": {
+"key": "153870336-1795672163",
+"circle": "Punjab",
+"mccmnc": [],
+"records": 704701
+},
+"PLPCGJKF.db": {
+"key": "38359040-1795672042",
+"circle": "Himachal Pradesh",
+"mccmnc": [],
+"records": 206752
+},
+"PPGIKMBN.db": {
+"key": "121430016-1791009670",
+"circle": "Andhra Pradesh & Telangana",
+"mccmnc": [],
+"records": 598106
+},
+"PPHKMNNO.db": {
+"key": "44789760-1791009759",
+"circle": "Kerala",
+"mccmnc": [],
+"records": 259137
+},
+"PPIMMNJL.db": {
+"key": "114561024-1791009918",
+"circle": "Uttar Pradesh (East)",
+"mccmnc": [],
+"records": 590142
+}
+}
